@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Reservations Dashboard</title>
+  </head>
+  <body>
+    <header>
+      <h1>Reservations Dashboard</h1>
+    </header>
+    <div>
+      <button><a href="/">Home</a></button>
+      <button><a href="/login">Login</a></button>
+    </div>
+    <main>
+      <div>
+        <div>
+          <div>Upcoming stays</div>
+          <div>4</div>
+        </div>
+        <div>
+          <div>This month revenue</div>
+          <div>$2,740</div>
+        </div>
+        <div>
+          <div>Pending requests</div>
+          <div>2</div>
+        </div>
+      </div>
+
+      <div>
+        <input type="search" placeholder="Search guest or listing" />
+        <select aria-label="Status filter">
+          <option value="">All statuses</option>
+          <option>Confirmed</option>
+          <option>Pending</option>
+          <option>Canceled</option>
+        </select>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Reservation #</th>
+            <th>Guest</th>
+            <th>Listing</th>
+            <th>Check‑in</th>
+            <th>Check‑out</th>
+            <th>Nights</th>
+            <th>Guests</th>
+            <th>Status</th>
+            <th>Payout</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>#A1Z9</td>
+            <td>Jonathan Carpio<br /><small>jona@example.com</small></td>
+            <td>Sunny Studio — DT</td>
+            <td>2025‑11‑03</td>
+            <td>2025‑11‑06</td>
+            <td>3</td>
+            <td>2</td>
+            <td><span>Confirmed</span></td>
+            <td>$420.00</td>
+          </tr>
+          <tr>
+            <td>#B7Q3</td>
+            <td>Jonathan Carpio</td>
+            <td>Loft w/ City View</td>
+            <td>2025‑11‑12</td>
+            <td>2025‑11‑14</td>
+            <td>2</td>
+            <td>3</td>
+            <td><span>Pending</span></td>
+            <td>$310.00</td>
+          </tr>
+        </tbody>
+      </table>
+    </main>
+  </body>
+</html>
